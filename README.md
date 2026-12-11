@@ -69,7 +69,8 @@ test: seed 2):
 Each run writes `config.yaml`, `metrics.json` (test, validation and training
 error, best step, training time) and a checkpoint to `results/<run_name>/`.
 The `config.yaml` and `metrics.json` of all runs of the study are included in
-this repository; the checkpoints are not.
+this repository; the checkpoints are not. The `git_hash` field in these files
+refers to the private development history and cannot be looked up here.
 
 **3. Cost model and figures.**
 

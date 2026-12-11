@@ -33,7 +33,7 @@ def grid_permutation(basis, n: int) -> np.ndarray:
     coords = basis.doflocs
     if coords.shape[1] != n * n:
         raise ValueError(
-            f"expected {n * n} DOFs on an {n}x{n} gird, got {coords.shape[1]}"
+            f"expected {n * n} DOFs on an {n}x{n} grid, got {coords.shape[1]}"
         )
 
     x = np.round(coords[0], 12)
