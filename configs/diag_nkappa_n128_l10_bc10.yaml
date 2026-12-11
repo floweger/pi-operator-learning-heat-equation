@@ -1,0 +1,30 @@
+run_name: diag_nkappa_n128_l10_bc10
+seed: 0
+
+# Completes the overview figure (plot_lambda_overview.py): hybrid regime
+# with the physics term only on the n_train fields that have an FEM
+# solution, lambda_pde = 0.01 / 0.1 / 1 / 10 at every budget.
+# lambda_bc = max(1, lambda_pde) (notes/findings.md, section 8).
+regime: hybrid
+lambda_pde: 10
+lambda_bc: 10.0
+n_kappa: 128
+n_collocation: 256
+normalization: data
+
+n_train: 128
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

@@ -1,0 +1,30 @@
+run_name: dgrid_physics_n128
+seed: 0
+
+# DeepONet with the PDE residual on the grid (finite differences, as for
+# the PINO) instead of autograd at collocation points: physics only on 128 kappa fields.
+# Identical to ablation_kappa_physics_n128 except for `residual: grid`. Separates the cost of
+# the residual computation from the architecture.
+residual: grid
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 128
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

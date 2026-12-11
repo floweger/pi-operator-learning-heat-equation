@@ -1,0 +1,36 @@
+run_name: strat_n128_l0.1
+seed: 0
+
+# Stratified batches, first spot check (notes/findings.md, section 8,
+# "Stratified batches"). Same as tune_lambda_n128_l0.1 except that each
+# batch of 32 fields keeps the ratio of labeled and unlabeled fields of the
+# pool: 2 labeled fields (data term + physics terms) and 30 unlabeled fields
+# (physics terms only), instead of 32 labeled fields for the data term and
+# 32 fields from the whole pool for the physics terms. Losses stay means, so
+# lambda sets the weighting as before (variant 1). Compare with
+# tune_lambda_n128_l0.1 (n_kappa = 2048) and diag_nkappa_n128_l0.1 (n_kappa
+# = n_train).
+regime: hybrid
+lambda_pde: 0.1
+lambda_bc: 1.0
+n_kappa: 2048
+stratified: true
+n_collocation: 256
+normalization: data
+
+n_train: 128
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

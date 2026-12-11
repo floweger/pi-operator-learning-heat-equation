@@ -1,0 +1,199 @@
+{
+  "resolution": 65,
+  "corr_len": 0.1,
+  "baseline_test_error": 0.23170414566993713,
+  "main_steps": 100000,
+  "plotting_commit": "3593d017f1160169ca07b2eaa7dd1ebb3f0090de",
+  "runs": [
+    {
+      "name": "ablation_sensors_stride1",
+      "stride": 1,
+      "seed": 0,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.08095492422580719,
+      "params": 242051,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride16",
+      "stride": 16,
+      "seed": 0,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.056833960115909576,
+      "params": 32051,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride16_seed1",
+      "stride": 16,
+      "seed": 1,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.054394494742155075,
+      "params": 32051,
+      "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+    },
+    {
+      "name": "ablation_sensors_stride16_seed2",
+      "stride": 16,
+      "seed": 2,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.057166531682014465,
+      "params": 32051,
+      "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+    },
+    {
+      "name": "ablation_sensors_stride1_seed1",
+      "stride": 1,
+      "seed": 1,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.08279263973236084,
+      "params": 242051,
+      "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+    },
+    {
+      "name": "ablation_sensors_stride1_seed2",
+      "stride": 1,
+      "seed": 2,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.0857655256986618,
+      "params": 242051,
+      "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+    },
+    {
+      "name": "ablation_sensors_stride2",
+      "stride": 2,
+      "seed": 0,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.08155123144388199,
+      "params": 85251,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride2_seed1",
+      "stride": 2,
+      "seed": 1,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.08091794699430466,
+      "params": 85251,
+      "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+    },
+    {
+      "name": "ablation_sensors_stride2_seed2",
+      "stride": 2,
+      "seed": 2,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.08144019544124603,
+      "params": 85251,
+      "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+    },
+    {
+      "name": "ablation_sensors_stride32",
+      "stride": 32,
+      "seed": 0,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.17279621958732605,
+      "params": 31251,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride32_seed1",
+      "stride": 32,
+      "seed": 1,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.1819515824317932,
+      "params": 31251,
+      "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+    },
+    {
+      "name": "ablation_sensors_stride32_seed2",
+      "stride": 32,
+      "seed": 2,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.17259132862091064,
+      "params": 31251,
+      "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+    },
+    {
+      "name": "ablation_sensors_stride4",
+      "stride": 4,
+      "seed": 0,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.030456727370619774,
+      "params": 45251,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride4_seed1",
+      "stride": 4,
+      "seed": 1,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.02763434872031212,
+      "params": 45251,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride4_seed2",
+      "stride": 4,
+      "seed": 2,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.028962846845388412,
+      "params": 45251,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride8",
+      "stride": 8,
+      "seed": 0,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.02309568040072918,
+      "params": 34851,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride8_200k",
+      "stride": 8,
+      "seed": 0,
+      "steps": 200000,
+      "n_train": 2048,
+      "test_error": 0.019837919622659683,
+      "params": 34851,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride8_seed1",
+      "stride": 8,
+      "seed": 1,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.02405487559735775,
+      "params": 34851,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    },
+    {
+      "name": "ablation_sensors_stride8_seed2",
+      "stride": 8,
+      "seed": 2,
+      "steps": 100000,
+      "n_train": 2048,
+      "test_error": 0.02380160614848137,
+      "params": 34851,
+      "git_hash": "7dfc2879204fd8561cd916c6d27a3f4f21260e3d"
+    }
+  ]
+}

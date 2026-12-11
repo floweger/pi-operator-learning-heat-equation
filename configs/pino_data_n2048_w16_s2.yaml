@@ -1,0 +1,30 @@
+run_name: pino_data_n2048_w16_s2
+seed: 2
+
+# Seed repeat of pino_data_n2048_w16 (seed 0); identical settings, only the seed differs.
+
+# Smaller FNO: same as pino_data_n2048, but width 16 instead of 32 (about 4x
+# fewer parameters in the Fourier layers). Question: does the accuracy hold at
+# a lower cost per step? Compare with pino_data_n2048 (test 0.00354, 82 ms per
+# step) and the DeepONet ablation_sensors_stride8 (test 0.0237).
+architecture: fno
+regime: data
+
+n_train: 2048
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval). The best checkpoint is reported either way.
+patience: 30000

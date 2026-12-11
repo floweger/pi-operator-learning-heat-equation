@@ -1,0 +1,27 @@
+run_name: deeponet_data_n2048_w175
+seed: 0
+
+# Capacity control for data only: DeepONet with width 175 instead of 50 in
+# branch and trunk (296,476 parameters, about as many as the FNO with
+# 298,369), trained with data only on 2048 FEM solutions. Identical to
+# ablation_sensors_stride8 (DeepONet data only, test error 0.0237 as mean over
+# three seeds, 0.0231 for seed 0) except for the widths. Shows whether the
+# wider DeepONet also gains with data, or only with the physics loss
+# (dgrid_physics_n2048_w175: 0.0291 vs. 0.0976 at width 50).
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 175
+  trunk_hidden: 175
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

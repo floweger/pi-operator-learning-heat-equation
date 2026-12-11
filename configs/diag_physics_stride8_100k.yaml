@@ -1,0 +1,26 @@
+run_name: diag_physics_stride8_100k
+seed: 0
+
+# Physics-informed regime at the same step count and learning-rate schedule
+# as the data-driven runs. n_train = 2048: the whole kappa pool, no FEM targets.
+regime: physics
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

@@ -1,0 +1,79 @@
+{
+  "baseline_test_error": 0.23170414566993713,
+  "data_driven_reference": 0.023650720715522766,
+  "plotting_commit": "3593d017f1160169ca07b2eaa7dd1ebb3f0090de",
+  "runs": [
+    {
+      "name": "ablation_kappa_physics_n16",
+      "n_fields": 16,
+      "normalization": "reference",
+      "test_error": 0.14647020399570465,
+      "train_error": 0.011618085205554962,
+      "best_val": 0.14531159400939941,
+      "best_step": 22000,
+      "final_val": 0.15339383482933044,
+      "ms_per_step": 19.765107796000084,
+      "git_hash": "9ad24ac703b2efe63647c4668b2f8a6e5878b7db"
+    },
+    {
+      "name": "ablation_kappa_physics_n32",
+      "n_fields": 32,
+      "normalization": "reference",
+      "test_error": 0.1300823986530304,
+      "train_error": 0.05519203469157219,
+      "best_val": 0.12788361310958862,
+      "best_step": 14000,
+      "final_val": 0.15575504302978516,
+      "ms_per_step": 33.754002351005326,
+      "git_hash": "cfb5741c509ac19abb3022dbba29ee3cc19fb0b7"
+    },
+    {
+      "name": "ablation_kappa_physics_n64",
+      "n_fields": 64,
+      "normalization": "reference",
+      "test_error": 0.11641974002122879,
+      "train_error": 0.038014739751815796,
+      "best_val": 0.1034901961684227,
+      "best_step": 46000,
+      "final_val": 0.10992640256881714,
+      "ms_per_step": 20.318075243999775,
+      "git_hash": "9ad24ac703b2efe63647c4668b2f8a6e5878b7db"
+    },
+    {
+      "name": "ablation_kappa_physics_n128",
+      "n_fields": 128,
+      "normalization": "reference",
+      "test_error": 0.10712677240371704,
+      "train_error": 0.050685323774814606,
+      "best_val": 0.1041969358921051,
+      "best_step": 28000,
+      "final_val": 0.11113695800304413,
+      "ms_per_step": 33.26964419799508,
+      "git_hash": "cfb5741c509ac19abb3022dbba29ee3cc19fb0b7"
+    },
+    {
+      "name": "ablation_kappa_physics_n512",
+      "n_fields": 512,
+      "normalization": "reference",
+      "test_error": 0.09685631096363068,
+      "train_error": 0.07816871255636215,
+      "best_val": 0.10240128636360168,
+      "best_step": 96000,
+      "final_val": 0.1036752387881279,
+      "ms_per_step": 29.663809334998952,
+      "git_hash": "cfb5741c509ac19abb3022dbba29ee3cc19fb0b7"
+    },
+    {
+      "name": "ablation_kappa_physics_n2048",
+      "n_fields": 2048,
+      "normalization": "reference",
+      "test_error": 0.10113196820020676,
+      "train_error": 0.10451515018939972,
+      "best_val": 0.10515647381544113,
+      "best_step": 96000,
+      "final_val": 0.10943421721458435,
+      "ms_per_step": 30.60273673599819,
+      "git_hash": "cfb5741c509ac19abb3022dbba29ee3cc19fb0b7"
+    }
+  ]
+}

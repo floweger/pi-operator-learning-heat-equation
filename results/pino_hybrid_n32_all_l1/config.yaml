@@ -1,0 +1,22 @@
+architecture: fno
+batch_size: 32
+eval_every: 2000
+lambda_bc: 1.0
+lambda_pde: 1.0
+lr: 0.001
+lr_decay: 0.6
+lr_decay_every: 25000
+model:
+  modes1: 12
+  modes2: 12
+  n_layers: 4
+  pad: 8
+  width: 16
+n_kappa: 2048
+n_steps: 100000
+n_train: 32
+normalization: data
+patience: 30000
+regime: hybrid
+run_name: pino_hybrid_n32_all_l1
+seed: 0

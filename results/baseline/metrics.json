@@ -1,0 +1,7 @@
+{
+  "description": "mean training field as a constant predictor",
+  "n_train": 2048,
+  "test_error": 0.23170414566993713,
+  "relative_spread": 0.2707712650299072,
+  "git_hash": "2662044f144b37ea41095bf5bf7808a0b894b184"
+}

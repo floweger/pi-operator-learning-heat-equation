@@ -1,0 +1,29 @@
+run_name: pino_data_n2048
+seed: 0
+
+# First FNO run: data only with all 2048 FEM samples, as a sanity check
+# against the DeepONet (ablation_sensors_stride8: val 0.0222, test 0.0237).
+# Same optimizer, schedule, batch size and step count as the DeepONet runs.
+# FNO settings: defaults of the Darcy example of Li et al. (2021): 12 modes
+# per direction, width 32, 4 Fourier layers, padding 8 (non-periodic domain).
+# The data term uses all 65 x 65 grid nodes of each field (n_points is not
+# used by the FNO). The prefix pino_ keeps FNO runs out of the DeepONet
+# evaluation scripts.
+architecture: fno
+regime: data
+
+n_train: 2048
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 32
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

@@ -1,0 +1,21 @@
+{
+  "regime": "physics",
+  "architecture": "fno",
+  "normalization": "reference",
+  "stats": {
+    "kappa_mean": -0.005078613292425871,
+    "kappa_std": 0.5393646955490112,
+    "u_mean": 0.034051543008607514,
+    "u_std": 0.022158992591061227
+  },
+  "test_error": 0.0021828352473676205,
+  "val_error": 0.0021866653114557266,
+  "best_step": 196000,
+  "stopped_at": null,
+  "train_error": 0.0018048756755888462,
+  "training_time": 15274.17807060032,
+  "eval_time": 7.3548798996489495,
+  "parameter_count": 298369,
+  "device": "cuda",
+  "git_hash": "9a37c72a8b1c42dac140805499cbcd914cc0f5ed"
+}

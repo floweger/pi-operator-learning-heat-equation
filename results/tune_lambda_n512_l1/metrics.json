@@ -1,0 +1,18 @@
+{
+  "regime": "hybrid",
+  "normalization": "data",
+  "stats": {
+    "kappa_mean": 0.00633686687797308,
+    "kappa_std": 0.5412737727165222,
+    "u_mean": 0.03388272225856781,
+    "u_std": 0.024270089343190193
+  },
+  "test_error": 0.07021685689687729,
+  "val_error": 0.0654723048210144,
+  "train_error": 0.03056929260492325,
+  "training_time": 3398.2685840000195,
+  "eval_time": 0.2551170999795431,
+  "parameter_count": 34851,
+  "device": "cuda",
+  "git_hash": "4aca61939f4bffcd3bf3d9d9ae7f9a40b18aaef9"
+}

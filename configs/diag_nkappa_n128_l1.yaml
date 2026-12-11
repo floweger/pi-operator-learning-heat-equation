@@ -1,0 +1,30 @@
+run_name: diag_nkappa_n128_l1
+seed: 0
+
+# Diagnostic for the lambda search (notes/findings.md, section 8): same as
+# tune_lambda_n128_l1, but n_kappa = n_train, so the physics term only
+# sees fields that also have an FEM solution. Tests whether the extra kappa
+# fields without data cause the poor results at small lambda.
+regime: hybrid
+lambda_pde: 1
+lambda_bc: 1.0
+n_kappa: 128
+n_collocation: 256
+normalization: data
+
+n_train: 128
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

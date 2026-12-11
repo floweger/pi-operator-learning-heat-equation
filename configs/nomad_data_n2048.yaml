@@ -1,0 +1,25 @@
+run_name: nomad_data_n2048
+seed: 0
+
+# Control for nomad_physics_n2048: NOMAD trained with data only on 2048 FEM
+# solutions. Identical to ablation_sensors_stride8 (DeepONet, test error
+# 0.0237) except for the architecture. Checks that the implementation works
+# and shows whether the nonlinear decoder also helps without a physics loss.
+architecture: nomad
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  decoder_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

@@ -1,0 +1,14 @@
+batch_size: 32
+eval_every: 500
+lr: 0.001
+lr_decay: 0.5
+lr_decay_every: 5000
+model:
+  hidden: 50
+  n_layers: 5
+  p: 100
+n_points: 256
+n_steps: 20000
+n_train: 512
+run_name: deeponet_n512_seed0
+seed: 0

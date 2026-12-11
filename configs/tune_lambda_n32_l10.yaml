@@ -1,0 +1,31 @@
+run_name: tune_lambda_n32_l10
+seed: 0
+
+# Lambda search for the hybrid regime (section 9 of notes/findings.md):
+# lambda_pde in 0.01 / 0.1 / 1 / 10 at the smallest and the largest FEM
+# budget. n_train FEM samples for the data term, n_kappa = 2048 kappa fields
+# (no FEM solution needed) for the physics term. lambda_bc fixed at 1.
+# Selection by validation error only.
+regime: hybrid
+lambda_pde: 10.0
+lambda_bc: 1.0
+n_kappa: 2048
+n_collocation: 256
+normalization: data
+
+n_train: 32
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

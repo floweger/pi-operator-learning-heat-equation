@@ -1,0 +1,35 @@
+run_name: pino_physics_n2048_200k_s2
+seed: 2
+
+# Seed repeat of pino_physics_n2048_200k (seed 0: test 0.00218). Identical
+# settings, only the seed differs.
+
+# Physics only on 2048 kappa fields, trained twice as long: is the PINO
+# limited by the number of steps? (physics only still improved by ~9.5 % in
+# the last quarter of 100k steps.) Same learning-rate schedule, so the rate
+# keeps falling every 25k steps (2.8e-5 at the end).
+# Compare with pino_physics_n2048 (0.00254) and pino_physics_n8192.
+architecture: fno
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+
+n_train: 2048
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 200000
+eval_every: 2000
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval). The best checkpoint is reported either way.
+patience: 30000

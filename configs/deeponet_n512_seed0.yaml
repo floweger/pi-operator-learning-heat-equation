@@ -1,0 +1,18 @@
+# configs/deeponet_n512_seed0.yaml
+run_name: deeponet_n512_seed0
+seed: 0
+
+n_train: 512
+n_points: 256     # trunk points drawn per training step
+batch_size: 32    # kappa fields per training step
+
+model:
+  p: 100
+  hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay: 0.5
+lr_decay_every: 5000
+n_steps: 20000
+eval_every: 500

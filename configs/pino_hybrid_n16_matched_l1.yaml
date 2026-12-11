@@ -1,0 +1,34 @@
+run_name: pino_hybrid_n16_matched_l1
+seed: 0
+
+# PINO hybrid at a small FEM budget: data term on n_train = 16 fields,
+# physics term only on the 16 fields with FEM data (n_kappa = n_train).
+# lambda_pde = 1, lambda_bc = max(1, lambda_pde)
+# (rule from the DeepONet study, notes/findings.md, section 8). Small budgets
+# first: there the FNO with data only overfits most (data only:
+# pino_data_n16), so the physics term has the most room to help.
+architecture: fno
+regime: hybrid
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_kappa: 16
+normalization: data
+
+n_train: 16
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval). The best checkpoint is reported either way.
+patience: 30000

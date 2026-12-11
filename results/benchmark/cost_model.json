@@ -1,0 +1,70 @@
+{
+  "fem": {
+    "seconds_per_sample_median": 0.020164550020126626,
+    "seconds_per_sample_mean": 0.02189675099798478,
+    "seconds_per_sample_generation": 0.021633209373931095,
+    "n_fields_timed": 200,
+    "flops_per_sample": 20503546.0,
+    "flops_detail": {
+      "nnz_L": 159891,
+      "nnz_U": 159891,
+      "factor_flops": 19863982.0,
+      "solve_flops": 639564.0
+    },
+    "n_unknowns": 3969
+  },
+  "training": {
+    "data": {
+      "config": "configs/budget_data_n128.yaml",
+      "flops_per_step": 31456000.0
+    },
+    "physics": {
+      "config": "configs/ablation_kappa_physics_n2048.yaml",
+      "flops_per_step": 3342784000.0
+    },
+    "hybrid_all_fields": {
+      "config": "configs/tune_lambda_n128_l1.yaml",
+      "flops_per_step": 3374240000.0
+    },
+    "hybrid_matched": {
+      "config": "configs/diag_nkappa_n128_l1.yaml",
+      "flops_per_step": 3374240000.0
+    },
+    "fno_data": {
+      "config": "configs/pino_data_n2048_w16.yaml",
+      "flops_per_step": 4584338176.0
+    },
+    "fno_physics": {
+      "config": "configs/pino_physics_n2048.yaml",
+      "flops_per_step": 4584338176.0
+    },
+    "fno_hybrid": {
+      "config": "configs/pino_hybrid_n64_all_l1.yaml",
+      "flops_per_step": 9168676352.0
+    },
+    "physics_grid": {
+      "config": "configs/dgrid_physics_n2048.yaml",
+      "flops_per_step": 466458400.0
+    },
+    "hybrid_grid": {
+      "config": "configs/dgrid_hybrid_n128.yaml",
+      "flops_per_step": 497914400.0
+    }
+  },
+  "settings": {
+    "steps": 3000,
+    "repeats": 3,
+    "fem_samples": 200,
+    "flop_steps": 10,
+    "timing": false,
+    "timing_order": "interleaved",
+    "fft_flops": "5 N log2 N per complex transform, half for real ones"
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.0+cu126",
+  "git_hash": "cb5d7f22f03a63be0879dce99a201da936bba7b2",
+  "date": "2026-11-02 13:35"
+}

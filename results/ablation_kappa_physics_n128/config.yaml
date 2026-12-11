@@ -1,0 +1,21 @@
+batch_size: 32
+eval_every: 2000
+lambda_bc: 1.0
+lambda_pde: 1.0
+lr: 0.001
+lr_decay: 0.6
+lr_decay_every: 25000
+model:
+  branch_hidden: 50
+  n_layers: 5
+  p: 100
+  trunk_hidden: 50
+n_collocation: 256
+n_points: 256
+n_steps: 100000
+n_train: 128
+normalization: reference
+regime: physics
+run_name: ablation_kappa_physics_n128
+seed: 0
+sensor_stride: 8

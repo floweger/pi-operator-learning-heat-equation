@@ -1,0 +1,9 @@
+{
+  "test_error": 0.07122144103050232,
+  "val_error": 0.06921344995498657,
+  "training_time": 427.9351013000414,
+  "eval_time": 0.23194399997009896,
+  "parameter_count": 635327,
+  "device": "cuda",
+  "git_hash": "2662044f144b37ea41095bf5bf7808a0b894b184"
+}

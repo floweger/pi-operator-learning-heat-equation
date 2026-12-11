@@ -1,0 +1,31 @@
+run_name: pino_data_n16_s1
+seed: 1
+
+# Seed repeat of pino_data_n16 (seed 0); identical settings, only the seed differs.
+
+# FNO data curve: data only with n_train = 16 FEM samples. Settings as in
+# pino_data_n2048_w16 (width 16, chosen over 32: more accurate and ~1.7x
+# faster per step, notes/findings.md, section 11). Compare with the DeepONet
+# budget_data_n16. Same optimizer, schedule, batch size and step count as
+# all other runs.
+architecture: fno
+regime: data
+
+n_train: 16
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval). The best checkpoint is reported either way.
+patience: 30000

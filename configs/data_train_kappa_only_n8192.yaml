@@ -1,0 +1,8 @@
+# configs/data_train_kappa_only_n8192.yaml
+name: kappa_n8192
+seed: 0
+kappa_only: True
+n_samples: 8192
+resolution: 65
+corr_len: 0.1
+sigma: 0.5

@@ -1,0 +1,18 @@
+architecture: fno
+batch_size: 32
+eval_every: 2000
+lr: 0.001
+lr_decay: 0.6
+lr_decay_every: 25000
+model:
+  modes1: 12
+  modes2: 12
+  n_layers: 4
+  pad: 8
+  width: 16
+n_steps: 100000
+n_train: 128
+patience: 30000
+regime: data
+run_name: pino_data_n128
+seed: 0

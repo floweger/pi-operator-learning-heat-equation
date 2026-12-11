@@ -1,0 +1,33 @@
+run_name: dgrid_physics_n2048_stride1
+seed: 0
+
+# DeepONet with the PDE residual on the grid (finite differences, as for
+# the PINO) instead of autograd at collocation points: physics only on 2048 kappa fields.
+# Identical to ablation_kappa_physics_n2048 except for `residual: grid`. Separates the cost of
+# the residual computation from the architecture.
+# Variant: all 4225 nodes as sensors (stride 1) instead of 81. Tests whether the DeepONet
+# physics-only limit (~0.10, residual 0.7-0.8 ||f||, see check_conditioning.py) comes from
+# the coarse branch input or from the trunk.
+residual: grid
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 1
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

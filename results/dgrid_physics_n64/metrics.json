@@ -1,0 +1,21 @@
+{
+  "regime": "physics",
+  "architecture": "deeponet",
+  "normalization": "reference",
+  "stats": {
+    "kappa_mean": -0.005078613292425871,
+    "kappa_std": 0.5393646955490112,
+    "u_mean": 0.034051543008607514,
+    "u_std": 0.022158992591061227
+  },
+  "test_error": 0.10772030055522919,
+  "val_error": 0.10108138620853424,
+  "best_step": 14000,
+  "stopped_at": null,
+  "train_error": 0.07298732548952103,
+  "training_time": 738.0364829000318,
+  "eval_time": 0.1879011999699287,
+  "parameter_count": 34851,
+  "device": "cuda",
+  "git_hash": "cb5d7f22f03a63be0879dce99a201da936bba7b2"
+}

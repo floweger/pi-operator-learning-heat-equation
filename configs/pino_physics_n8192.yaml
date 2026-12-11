@@ -1,0 +1,36 @@
+run_name: pino_physics_n8192
+seed: 0
+
+# Physics only on 8192 kappa fields instead of 2048: is the PINO limited by
+# the number of fields? data/train8192 starts with the 2048 fields of
+# data/train (same seed), so the prefix property holds. Normalization stays
+# on data/train (reference statistics), as in all physics-only runs.
+# Compare with pino_physics_n2048 (mean of 3 seeds: 0.00254) and with
+# hybrid n_train = 2048 (0.00223). With 100k steps each field is seen about
+# 4x less often than with 2048 fields; pino_physics_n2048_200k separates
+# this effect.
+architecture: fno
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+
+n_train: 8192
+train_data: data/train8192
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval). The best checkpoint is reported either way.
+patience: 30000

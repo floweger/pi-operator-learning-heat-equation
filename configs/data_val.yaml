@@ -1,0 +1,7 @@
+# configs/data_val.yaml
+name: val
+seed: 1
+n_samples: 128
+resolution: 65
+corr_len: 0.1
+sigma: 0.5

@@ -1,0 +1,30 @@
+run_name: tune_lambda_n64_l1
+seed: 0
+
+# Small budgets, requested by B. Geiger (2026-10-16): hybrid regime at
+# n_train = 16, 32, 64, lambda_pde = 0.01 / 0.1 / 1 / 10, with the physics
+# term on all 2048 kappa fields (most without FEM data).
+# lambda_bc = max(1, lambda_pde) (notes/findings.md, section 8).
+regime: hybrid
+lambda_pde: 1
+lambda_bc: 1.0
+n_kappa: 2048
+n_collocation: 256
+normalization: data
+
+n_train: 64
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

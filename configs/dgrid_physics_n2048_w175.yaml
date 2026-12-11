@@ -1,0 +1,31 @@
+run_name: dgrid_physics_n2048_w175
+seed: 0
+
+# Capacity control: DeepONet with width 175 instead of 50 in branch and trunk
+# (296,476 parameters, about as many as the FNO with 298,369), physics only on
+# 2048 kappa fields with the grid residual. Identical to dgrid_physics_n2048
+# except for the widths. Tests whether model size alone, without local access
+# to kappa, explains why the physics-informed DeepONet stays at about 0.10.
+residual: grid
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 175
+  trunk_hidden: 175
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

@@ -1,0 +1,101 @@
+[
+  {
+    "model": "DeepONet data",
+    "err_vs_fd": 0.023037522237671644,
+    "rel_resid_median": 0.5643548872911122,
+    "eig_pos_median": 0.4490598253936766,
+    "err_share_low_median": 0.2584509409351645,
+    "resid_share_low_median": 0.0023831134071948005,
+    "max_boundary": 0.0018166908412240446
+  },
+  {
+    "model": "DeepONet physics (autograd)",
+    "err_vs_fd": 0.10083130605037517,
+    "rel_resid_median": 0.2678160607552781,
+    "eig_pos_median": 0.27027899531610505,
+    "err_share_low_median": 0.911624454552848,
+    "resid_share_low_median": 0.2153472110547751,
+    "max_boundary": 0.001541020697914064
+  },
+  {
+    "model": "DeepONet physics (grid)",
+    "err_vs_fd": 0.09916817640526292,
+    "rel_resid_median": 0.2620638064472439,
+    "eig_pos_median": 0.26345567830696415,
+    "err_share_low_median": 0.9216811185433447,
+    "resid_share_low_median": 0.23500548725260867,
+    "max_boundary": 0.0014243654441088438
+  },
+  {
+    "model": "DeepONet physics (grid, 4225 sensors)",
+    "err_vs_fd": 0.2085977450294938,
+    "rel_resid_median": 0.5075687412525557,
+    "eig_pos_median": 0.20580567806737002,
+    "err_share_low_median": 0.9339886762061917,
+    "resid_share_low_median": 0.27848585886346244,
+    "max_boundary": 0.0015910156071186066
+  },
+  {
+    "model": "FNO data",
+    "err_vs_fd": 0.00322946751867429,
+    "rel_resid_median": 0.20286109324934365,
+    "eig_pos_median": 0.5360933234673702,
+    "err_share_low_median": 0.5181593509723295,
+    "resid_share_low_median": 0.0004715122869812999,
+    "max_boundary": 0.00014987500617280602
+  },
+  {
+    "model": "PINO physics",
+    "err_vs_fd": 0.0024962506656421987,
+    "rel_resid_median": 0.009685257375526987,
+    "eig_pos_median": 0.44340524322667585,
+    "err_share_low_median": 0.8215985851680343,
+    "resid_share_low_median": 0.17415487717932684,
+    "max_boundary": 0.0001593359629623592
+  },
+  {
+    "model": "DeepONet data (width 175)",
+    "err_vs_fd": 0.019469375193803963,
+    "rel_resid_median": 0.47644927999455555,
+    "eig_pos_median": 0.4232868485680503,
+    "err_share_low_median": 0.39421673467043666,
+    "resid_share_low_median": 0.004228570797180843,
+    "max_boundary": 0.0010146777494810522
+  },
+  {
+    "model": "DeepONet physics (grid, kappa in trunk)",
+    "err_vs_fd": 0.0286795712334146,
+    "rel_resid_median": 0.1308742925027403,
+    "eig_pos_median": 0.45200432745250085,
+    "err_share_low_median": 0.6805546823314225,
+    "resid_share_low_median": 0.10826024289472028,
+    "max_boundary": 0.0017733320128172636
+  },
+  {
+    "model": "DeepONet physics (grid, width 175)",
+    "err_vs_fd": 0.028014016850529563,
+    "rel_resid_median": 0.17410089558625827,
+    "eig_pos_median": 0.3869104994017584,
+    "err_share_low_median": 0.7279244809544377,
+    "resid_share_low_median": 0.04230096791865837,
+    "max_boundary": 0.0011316300369799137
+  },
+  {
+    "model": "DeepONet physics (grid, width 175, kappa in trunk)",
+    "err_vs_fd": 0.025061682091081325,
+    "rel_resid_median": 0.11230056521980532,
+    "eig_pos_median": 0.41542878728440347,
+    "err_share_low_median": 0.6736145576480443,
+    "resid_share_low_median": 0.12232858651151159,
+    "max_boundary": 0.0010248993639834225
+  },
+  {
+    "model": "FEM solution",
+    "err_vs_fd": 0.00030209665865189655,
+    "rel_resid_median": 0.005161398616289689,
+    "eig_pos_median": 0.35516570131088043,
+    "err_share_low_median": 0.7328347702404896,
+    "resid_share_low_median": 0.005539920870508943,
+    "max_boundary": 0.0
+  }
+]

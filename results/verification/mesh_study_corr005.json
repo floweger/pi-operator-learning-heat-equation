@@ -1,0 +1,33 @@
+{
+  "config": null,
+  "reference_resolution": 257,
+  "n_fields": 8,
+  "rng_seed": 12345,
+  "corr_len": 0.05,
+  "sigma": 0.5,
+  "git_hash": "c804ea89554faecd0d7cab6a818c4b89bf7402ee",
+  "timestamp_utc": "2026-10-02T18:00:40+00:00",
+  "rows": [
+    {
+      "n": 33,
+      "mean_rel_err": 0.00924993923726197,
+      "max_rel_err": 0.011736933310379227,
+      "order": null,
+      "cost_per_sample_s": 0.00672942499659257
+    },
+    {
+      "n": 65,
+      "mean_rel_err": 0.002324044525840981,
+      "max_rel_err": 0.002917395646141385,
+      "order": 1.992806179340261,
+      "cost_per_sample_s": 0.028308599998126738
+    },
+    {
+      "n": 129,
+      "mean_rel_err": 0.0004712380166639277,
+      "max_rel_err": 0.0005899145461523825,
+      "order": 2.302109872292936,
+      "cost_per_sample_s": 0.1650599625063478
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+batch_size: 1
+eval_every: 500
+lr: 0.001
+lr_decay: 0.6
+lr_decay_every: 5000
+model:
+  branch_hidden: 50
+  n_layers: 5
+  p: 100
+  trunk_hidden: 50
+n_points: 4225
+n_steps: 20000
+n_train: 1
+run_name: diag_overfit_single
+seed: 0
+sensor_stride: 1

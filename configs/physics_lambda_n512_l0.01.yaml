@@ -1,0 +1,30 @@
+run_name: physics_lambda_n512_l0.01
+seed: 0
+
+# Physics-only reference for the overview figure (plot_lambda_overview.py):
+# physics regime on the first n_train kappa fields with the same PDE and
+# boundary weights as the hybrid runs, lambda_bc = max(1, lambda_pde). For
+# lambda_pde = 1 the reference is ablation_kappa_physics_n<n>. No FEM
+# solution is used (normalization: reference).
+regime: physics
+normalization: reference
+lambda_pde: 0.01
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 512
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

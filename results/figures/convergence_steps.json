@@ -1,0 +1,684 @@
+{
+  "tolerance": 0.05,
+  "plotting_commit": "cb5d7f22f03a63be0879dce99a201da936bba7b2",
+  "points": [
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 16,
+      "runs": [
+        "budget_data_n16",
+        "seed_budget_data_n16_s1",
+        "seed_budget_data_n16_s2"
+      ],
+      "steps_mean": 6000.0,
+      "steps_min": 6000,
+      "steps_max": 6000,
+      "best_step_mean": 10000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 32,
+      "runs": [
+        "budget_data_n32",
+        "seed_budget_data_n32_s1",
+        "seed_budget_data_n32_s2"
+      ],
+      "steps_mean": 6000.0,
+      "steps_min": 4000,
+      "steps_max": 8000,
+      "best_step_mean": 7333.333333333333,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 64,
+      "runs": [
+        "budget_data_n64",
+        "seed_budget_data_n64_s1",
+        "seed_budget_data_n64_s2"
+      ],
+      "steps_mean": 6666.666666666667,
+      "steps_min": 4000,
+      "steps_max": 10000,
+      "best_step_mean": 10000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 128,
+      "runs": [
+        "budget_data_n128",
+        "seed_budget_data_n128_s1",
+        "seed_budget_data_n128_s2"
+      ],
+      "steps_mean": 11333.333333333334,
+      "steps_min": 8000,
+      "steps_max": 14000,
+      "best_step_mean": 22666.666666666668,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 512,
+      "runs": [
+        "budget_data_n512",
+        "seed_budget_data_n512_s1",
+        "seed_budget_data_n512_s2"
+      ],
+      "steps_mean": 51333.333333333336,
+      "steps_min": 38000,
+      "steps_max": 64000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 2048,
+      "runs": [
+        "ablation_sensors_stride8",
+        "ablation_sensors_stride8_seed1",
+        "ablation_sensors_stride8_seed2"
+      ],
+      "steps_mean": 80666.66666666667,
+      "steps_min": 76000,
+      "steps_max": 88000,
+      "best_step_mean": 92666.66666666667,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 16,
+      "runs": [
+        "tune_lambda_n16_l10_bc10",
+        "seed_tune_lambda_n16_l10_bc10_s1",
+        "seed_tune_lambda_n16_l10_bc10_s2"
+      ],
+      "steps_mean": 82666.66666666667,
+      "steps_min": 78000,
+      "steps_max": 86000,
+      "best_step_mean": 86000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 32,
+      "runs": [
+        "tune_lambda_n32_l1",
+        "seed_tune_lambda_n32_l1_s1",
+        "seed_tune_lambda_n32_l1_s2"
+      ],
+      "steps_mean": 77333.33333333333,
+      "steps_min": 74000,
+      "steps_max": 80000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 64,
+      "runs": [
+        "diag_nkappa_n64_l1",
+        "seed_diag_nkappa_n64_l1_s1",
+        "seed_diag_nkappa_n64_l1_s2"
+      ],
+      "steps_mean": 9333.333333333334,
+      "steps_min": 8000,
+      "steps_max": 10000,
+      "best_step_mean": 9333.333333333334,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 128,
+      "runs": [
+        "diag_nkappa_n128_l0.1",
+        "seed_diag_nkappa_n128_l0.1_s1",
+        "seed_diag_nkappa_n128_l0.1_s2"
+      ],
+      "steps_mean": 15333.333333333334,
+      "steps_min": 12000,
+      "steps_max": 18000,
+      "best_step_mean": 24666.666666666668,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 512,
+      "runs": [
+        "diag_nkappa_n512_l0.1",
+        "seed_diag_nkappa_n512_l0.1_s1",
+        "seed_diag_nkappa_n512_l0.1_s2"
+      ],
+      "steps_mean": 46666.666666666664,
+      "steps_min": 30000,
+      "steps_max": 56000,
+      "best_step_mean": 91333.33333333333,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 2048,
+      "runs": [
+        "tune_lambda_n2048_l0.01",
+        "seed_tune_lambda_n2048_l0.01_s1",
+        "seed_tune_lambda_n2048_l0.01_s2"
+      ],
+      "steps_mean": 77333.33333333333,
+      "steps_min": 76000,
+      "steps_max": 80000,
+      "best_step_mean": 93333.33333333333,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 16,
+      "runs": [
+        "ablation_kappa_physics_n16"
+      ],
+      "steps_mean": 14000.0,
+      "steps_min": 14000,
+      "steps_max": 14000,
+      "best_step_mean": 22000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 32,
+      "runs": [
+        "ablation_kappa_physics_n32"
+      ],
+      "steps_mean": 12000.0,
+      "steps_min": 12000,
+      "steps_max": 12000,
+      "best_step_mean": 14000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 64,
+      "runs": [
+        "ablation_kappa_physics_n64",
+        "seed_ablation_kappa_physics_n64_s1",
+        "seed_ablation_kappa_physics_n64_s2"
+      ],
+      "steps_mean": 16000.0,
+      "steps_min": 12000,
+      "steps_max": 20000,
+      "best_step_mean": 31333.333333333332,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 128,
+      "runs": [
+        "ablation_kappa_physics_n128"
+      ],
+      "steps_mean": 28000.0,
+      "steps_min": 28000,
+      "steps_max": 28000,
+      "best_step_mean": 28000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 512,
+      "runs": [
+        "ablation_kappa_physics_n512"
+      ],
+      "steps_mean": 48000.0,
+      "steps_min": 48000,
+      "steps_max": 48000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 2048,
+      "runs": [
+        "ablation_kappa_physics_n2048",
+        "seed_ablation_kappa_physics_n2048_s1",
+        "seed_ablation_kappa_physics_n2048_s2"
+      ],
+      "steps_mean": 83333.33333333333,
+      "steps_min": 80000,
+      "steps_max": 86000,
+      "best_step_mean": 93333.33333333333,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "hybrid",
+      "n": 16,
+      "runs": [
+        "dgrid_hybrid_n16"
+      ],
+      "steps_mean": 84000.0,
+      "steps_min": 84000,
+      "steps_max": 84000,
+      "best_step_mean": 84000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "hybrid",
+      "n": 32,
+      "runs": [
+        "dgrid_hybrid_n32"
+      ],
+      "steps_mean": 80000.0,
+      "steps_min": 80000,
+      "steps_max": 80000,
+      "best_step_mean": 82000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "hybrid",
+      "n": 64,
+      "runs": [
+        "dgrid_hybrid_n64"
+      ],
+      "steps_mean": 16000.0,
+      "steps_min": 16000,
+      "steps_max": 16000,
+      "best_step_mean": 16000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "hybrid",
+      "n": 128,
+      "runs": [
+        "dgrid_hybrid_n128"
+      ],
+      "steps_mean": 12000.0,
+      "steps_min": 12000,
+      "steps_max": 12000,
+      "best_step_mean": 26000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "hybrid",
+      "n": 512,
+      "runs": [
+        "dgrid_hybrid_n512"
+      ],
+      "steps_mean": 50000.0,
+      "steps_min": 50000,
+      "steps_max": 50000,
+      "best_step_mean": 98000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "hybrid",
+      "n": 2048,
+      "runs": [
+        "dgrid_hybrid_n2048"
+      ],
+      "steps_mean": 76000.0,
+      "steps_min": 76000,
+      "steps_max": 76000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "physics",
+      "n": 16,
+      "runs": [
+        "dgrid_physics_n16"
+      ],
+      "steps_mean": 12000.0,
+      "steps_min": 12000,
+      "steps_max": 12000,
+      "best_step_mean": 20000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "physics",
+      "n": 32,
+      "runs": [
+        "dgrid_physics_n32"
+      ],
+      "steps_mean": 10000.0,
+      "steps_min": 10000,
+      "steps_max": 10000,
+      "best_step_mean": 14000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "physics",
+      "n": 64,
+      "runs": [
+        "dgrid_physics_n64"
+      ],
+      "steps_mean": 14000.0,
+      "steps_min": 14000,
+      "steps_max": 14000,
+      "best_step_mean": 14000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "physics",
+      "n": 128,
+      "runs": [
+        "dgrid_physics_n128"
+      ],
+      "steps_mean": 22000.0,
+      "steps_min": 22000,
+      "steps_max": 22000,
+      "best_step_mean": 26000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "physics",
+      "n": 512,
+      "runs": [
+        "dgrid_physics_n512"
+      ],
+      "steps_mean": 54000.0,
+      "steps_min": 54000,
+      "steps_max": 54000,
+      "best_step_mean": 84000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "deeponet_grid",
+      "regime": "physics",
+      "n": 2048,
+      "runs": [
+        "dgrid_physics_n2048"
+      ],
+      "steps_mean": 86000.0,
+      "steps_min": 86000,
+      "steps_max": 86000,
+      "best_step_mean": 92000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 16,
+      "runs": [
+        "pino_data_n16",
+        "pino_data_n16_s1",
+        "pino_data_n16_s2"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 2000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 32,
+      "runs": [
+        "pino_data_n32",
+        "pino_data_n32_s1",
+        "pino_data_n32_s2"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 4000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 64,
+      "runs": [
+        "pino_data_n64",
+        "pino_data_n64_s1",
+        "pino_data_n64_s2"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 3333.3333333333335,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 128,
+      "runs": [
+        "pino_data_n128",
+        "pino_data_n128_s1",
+        "pino_data_n128_s2"
+      ],
+      "steps_mean": 4000.0,
+      "steps_min": 2000,
+      "steps_max": 6000,
+      "best_step_mean": 5333.333333333333,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 512,
+      "runs": [
+        "pino_data_n512",
+        "pino_data_n512_s1",
+        "pino_data_n512_s2"
+      ],
+      "steps_mean": 49333.333333333336,
+      "steps_min": 46000,
+      "steps_max": 52000,
+      "best_step_mean": 96666.66666666667,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 2048,
+      "runs": [
+        "pino_data_n2048_w16",
+        "pino_data_n2048_w16_s1",
+        "pino_data_n2048_w16_s2"
+      ],
+      "steps_mean": 78000.0,
+      "steps_min": 76000,
+      "steps_max": 82000,
+      "best_step_mean": 94000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 16,
+      "runs": [
+        "pino_hybrid_n16_all_l1",
+        "pino_hybrid_n16_all_l1_s1",
+        "pino_hybrid_n16_all_l1_s2"
+      ],
+      "steps_mean": 84000.0,
+      "steps_min": 80000,
+      "steps_max": 86000,
+      "best_step_mean": 97333.33333333333,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 32,
+      "runs": [
+        "pino_hybrid_n32_all_l1",
+        "pino_hybrid_n32_all_l1_s1",
+        "pino_hybrid_n32_all_l1_s2"
+      ],
+      "steps_mean": 84000.0,
+      "steps_min": 78000,
+      "steps_max": 90000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 64,
+      "runs": [
+        "pino_hybrid_n64_all_l1",
+        "pino_hybrid_n64_all_l1_s1",
+        "pino_hybrid_n64_all_l1_s2"
+      ],
+      "steps_mean": 84000.0,
+      "steps_min": 78000,
+      "steps_max": 88000,
+      "best_step_mean": 95333.33333333333,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 128,
+      "runs": [
+        "pino_hybrid_n128_all_l1"
+      ],
+      "steps_mean": 86000.0,
+      "steps_min": 86000,
+      "steps_max": 86000,
+      "best_step_mean": 98000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 512,
+      "runs": [
+        "pino_hybrid_n512_all_l1"
+      ],
+      "steps_mean": 78000.0,
+      "steps_min": 78000,
+      "steps_max": 78000,
+      "best_step_mean": 90000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 2048,
+      "runs": [
+        "pino_hybrid_n2048_all_l1",
+        "pino_hybrid_n2048_all_l1_s1",
+        "pino_hybrid_n2048_all_l1_s2"
+      ],
+      "steps_mean": 87333.33333333333,
+      "steps_min": 82000,
+      "steps_max": 92000,
+      "best_step_mean": 96666.66666666667,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 16,
+      "runs": [
+        "pino_physics_n16"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 2000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 32,
+      "runs": [
+        "pino_physics_n32"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 4000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 64,
+      "runs": [
+        "pino_physics_n64"
+      ],
+      "steps_mean": 8000.0,
+      "steps_min": 8000,
+      "steps_max": 8000,
+      "best_step_mean": 86000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 128,
+      "runs": [
+        "pino_physics_n128",
+        "pino_physics_n128_s1",
+        "pino_physics_n128_s2"
+      ],
+      "steps_mean": 15333.333333333334,
+      "steps_min": 8000,
+      "steps_max": 22000,
+      "best_step_mean": 72000.0,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 512,
+      "runs": [
+        "pino_physics_n512",
+        "pino_physics_n512_s1",
+        "pino_physics_n512_s2"
+      ],
+      "steps_mean": 74000.0,
+      "steps_min": 72000,
+      "steps_max": 78000,
+      "best_step_mean": 92666.66666666667,
+      "n_steps": 100000
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 2048,
+      "runs": [
+        "pino_physics_n2048",
+        "pino_physics_n2048_s1",
+        "pino_physics_n2048_s2"
+      ],
+      "steps_mean": 85333.33333333333,
+      "steps_min": 78000,
+      "steps_max": 92000,
+      "best_step_mean": 94000.0,
+      "n_steps": 100000
+    }
+  ]
+}

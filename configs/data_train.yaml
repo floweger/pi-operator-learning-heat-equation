@@ -1,0 +1,7 @@
+# configs/data_train.yaml
+name: train
+seed: 0
+n_samples: 2048
+resolution: 65
+corr_len: 0.1
+sigma: 0.5

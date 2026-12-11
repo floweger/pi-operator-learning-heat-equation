@@ -1,0 +1,35 @@
+run_name: pino_physics_n2048_s1
+seed: 1
+
+# Seed repeat of pino_physics_n2048 (seed 0: test 0.00258), the main PINO
+# result. Identical settings, only the seed differs.
+
+# PINO reference without any FEM data: FNO (width 16) trained only with the
+# grid PDE residual and the boundary term on 2048 kappa fields. In the physics
+# regime n_train is the number of kappa fields; no FEM solution is used, not
+# even for the normalization (normalization: reference). Compare with the
+# DeepONet ablation_kappa_physics_n2048 (test 0.101) and the FNO data curve.
+architecture: fno
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+
+n_train: 2048
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval). The best checkpoint is reported either way.
+patience: 30000

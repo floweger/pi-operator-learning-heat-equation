@@ -1,0 +1,33 @@
+run_name: nomad_physics_n2048
+seed: 0
+
+# NOMAD (nonlinear decoder instead of the dot product of the DeepONet),
+# physics only on 2048 kappa fields with the grid residual. Identical to
+# dgrid_physics_n2048 except for the architecture: same branch input
+# (81 sensors), same residual, about the same number of parameters
+# (34,801 vs. 34,851). Tests whether the linear decoder is why the
+# physics-informed DeepONet stays at a test error of about 0.10.
+architecture: nomad
+residual: grid
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  decoder_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

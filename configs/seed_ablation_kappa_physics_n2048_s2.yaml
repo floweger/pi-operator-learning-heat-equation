@@ -1,0 +1,34 @@
+run_name: seed_ablation_kappa_physics_n2048_s2
+seed: 2
+
+# Seed repeat (notes/findings.md, section 8, "Seeds at the best settings"):
+# same as ablation_kappa_physics_n2048 except the seed. Tests whether the 5-7 % gain of the best
+# hybrid setting over the best pure regime is larger than the seed spread.
+
+# Sensitivity analysis: how many kappa fields does the physics-informed regime
+# need? In this regime n_train is the number of kappa fields (prefix of the
+# pool). No FEM solution is used, not even for the normalization
+# (normalization: reference). Otherwise the same settings as
+# diag_physics_stride8_100k.
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

@@ -1,0 +1,31 @@
+run_name: dgrid_physics_n2048_p200
+seed: 0
+
+# Control for nomad_physics_n2048: the DeepONet with twice as many trunk
+# functions (p = 200 instead of 100), physics only on 2048 kappa fields with
+# the grid residual. Identical to dgrid_physics_n2048 except for p. If a
+# larger linear basis already helps, the limit is the number of basis
+# functions rather than the linearity of the decoder.
+residual: grid
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 200
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

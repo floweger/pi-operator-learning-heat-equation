@@ -1,0 +1,33 @@
+{
+  "config": ".\\configs\\data_train.yaml",
+  "reference_resolution": 257,
+  "n_fields": 8,
+  "rng_seed": 12345,
+  "corr_len": 0.1,
+  "sigma": 0.5,
+  "git_hash": "e7ca14157786e6eb8fc565278bcafc92ed8d792e",
+  "timestamp_utc": "2026-10-02T17:51:16+00:00",
+  "rows": [
+    {
+      "n": 33,
+      "mean_rel_err": 0.0026358507636506804,
+      "max_rel_err": 0.003746577899386372,
+      "order": null,
+      "cost_per_sample_s": 0.006923024993739091
+    },
+    {
+      "n": 65,
+      "mean_rel_err": 0.0006367616596982964,
+      "max_rel_err": 0.0009078032028277591,
+      "order": 2.049443313344654,
+      "cost_per_sample_s": 0.027410737493482884
+    },
+    {
+      "n": 129,
+      "mean_rel_err": 0.0001278179061485396,
+      "max_rel_err": 0.00018236061482984937,
+      "order": 2.3166635126798067,
+      "cost_per_sample_s": 0.156748974994116
+    }
+  ]
+}

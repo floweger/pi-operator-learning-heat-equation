@@ -1,0 +1,35 @@
+run_name: pino_hybrid_n2048_all_l1
+seed: 0
+
+# PINO hybrid: data term on n_train = 2048 fields, physics term on all 2048
+# kappa fields (n_kappa = 2048). lambda_pde = 1, lambda_bc = max(1, lambda_pde)
+# (rule from the DeepONet study, notes/findings.md, section 8).
+# At n_train = 2048 every field has an FEM solution, so the physics term
+# uses the same fields as the data term ('all' and 'matched' are the same
+# run). Question: do full data and physics together beat each alone
+# (pino_data_n2048_w16, pino_physics_n2048)?
+architecture: fno
+regime: hybrid
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_kappa: 2048
+normalization: data
+
+n_train: 2048
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval). The best checkpoint is reported either way.
+patience: 30000

@@ -1,0 +1,7 @@
+# configs/data_test.yaml
+name: test
+seed: 2
+n_samples: 256
+resolution: 65
+corr_len: 0.1
+sigma: 0.5

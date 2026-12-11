@@ -1,0 +1,636 @@
+{
+  "tolerance": 0.05,
+  "plotting_commit": "cb5d7f22f03a63be0879dce99a201da936bba7b2",
+  "points": [
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 16,
+      "runs": [
+        "budget_data_n16",
+        "seed_budget_data_n16_s1",
+        "seed_budget_data_n16_s2"
+      ],
+      "steps_mean": 6000.0,
+      "steps_min": 6000,
+      "steps_max": 6000,
+      "best_step_mean": 10000.0,
+      "n_steps": 100000,
+      "test_mean": 0.1389242708683014,
+      "test_min": 0.13406187295913696,
+      "test_max": 0.143621027469635
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 32,
+      "runs": [
+        "budget_data_n32",
+        "seed_budget_data_n32_s1",
+        "seed_budget_data_n32_s2"
+      ],
+      "steps_mean": 6000.0,
+      "steps_min": 4000,
+      "steps_max": 8000,
+      "best_step_mean": 7333.333333333333,
+      "n_steps": 100000,
+      "test_mean": 0.14680685102939606,
+      "test_min": 0.1290234625339508,
+      "test_max": 0.15722592175006866
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 64,
+      "runs": [
+        "budget_data_n64",
+        "seed_budget_data_n64_s1",
+        "seed_budget_data_n64_s2"
+      ],
+      "steps_mean": 6666.666666666667,
+      "steps_min": 4000,
+      "steps_max": 10000,
+      "best_step_mean": 10000.0,
+      "n_steps": 100000,
+      "test_mean": 0.11418780187765758,
+      "test_min": 0.11033599078655243,
+      "test_max": 0.11748944967985153
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 128,
+      "runs": [
+        "budget_data_n128",
+        "seed_budget_data_n128_s1",
+        "seed_budget_data_n128_s2"
+      ],
+      "steps_mean": 11333.333333333334,
+      "steps_min": 8000,
+      "steps_max": 14000,
+      "best_step_mean": 22666.666666666668,
+      "n_steps": 100000,
+      "test_mean": 0.08472450325886409,
+      "test_min": 0.08188176155090332,
+      "test_max": 0.08788929879665375
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 512,
+      "runs": [
+        "budget_data_n512",
+        "seed_budget_data_n512_s1",
+        "seed_budget_data_n512_s2"
+      ],
+      "steps_mean": 51333.333333333336,
+      "steps_min": 38000,
+      "steps_max": 64000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000,
+      "test_mean": 0.04600625361005465,
+      "test_min": 0.044857174158096313,
+      "test_max": 0.04699958860874176
+    },
+    {
+      "arch": "deeponet",
+      "regime": "data",
+      "n": 2048,
+      "runs": [
+        "ablation_sensors_stride8",
+        "ablation_sensors_stride8_seed1",
+        "ablation_sensors_stride8_seed2"
+      ],
+      "steps_mean": 80666.66666666667,
+      "steps_min": 76000,
+      "steps_max": 88000,
+      "best_step_mean": 92666.66666666667,
+      "n_steps": 100000,
+      "test_mean": 0.023650720715522766,
+      "test_min": 0.02309568040072918,
+      "test_max": 0.02405487559735775
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 16,
+      "runs": [
+        "tune_lambda_n16_l10_bc10",
+        "seed_tune_lambda_n16_l10_bc10_s1",
+        "seed_tune_lambda_n16_l10_bc10_s2"
+      ],
+      "steps_mean": 82666.66666666667,
+      "steps_min": 78000,
+      "steps_max": 86000,
+      "best_step_mean": 86000.0,
+      "n_steps": 100000,
+      "test_mean": 0.10280195871988933,
+      "test_min": 0.09968200325965881,
+      "test_max": 0.10527637600898743
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 32,
+      "runs": [
+        "tune_lambda_n32_l1",
+        "seed_tune_lambda_n32_l1_s1",
+        "seed_tune_lambda_n32_l1_s2"
+      ],
+      "steps_mean": 77333.33333333333,
+      "steps_min": 74000,
+      "steps_max": 80000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000,
+      "test_mean": 0.10007831454277039,
+      "test_min": 0.0956624299287796,
+      "test_max": 0.10378317534923553
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 64,
+      "runs": [
+        "diag_nkappa_n64_l1",
+        "seed_diag_nkappa_n64_l1_s1",
+        "seed_diag_nkappa_n64_l1_s2"
+      ],
+      "steps_mean": 9333.333333333334,
+      "steps_min": 8000,
+      "steps_max": 10000,
+      "best_step_mean": 9333.333333333334,
+      "n_steps": 100000,
+      "test_mean": 0.09965126464764278,
+      "test_min": 0.09589244425296783,
+      "test_max": 0.10223205387592316
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 128,
+      "runs": [
+        "diag_nkappa_n128_l0.1",
+        "seed_diag_nkappa_n128_l0.1_s1",
+        "seed_diag_nkappa_n128_l0.1_s2"
+      ],
+      "steps_mean": 15333.333333333334,
+      "steps_min": 12000,
+      "steps_max": 18000,
+      "best_step_mean": 24666.666666666668,
+      "n_steps": 100000,
+      "test_mean": 0.08066760251919429,
+      "test_min": 0.07925839722156525,
+      "test_max": 0.08217485249042511
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 512,
+      "runs": [
+        "diag_nkappa_n512_l0.1",
+        "seed_diag_nkappa_n512_l0.1_s1",
+        "seed_diag_nkappa_n512_l0.1_s2"
+      ],
+      "steps_mean": 46666.666666666664,
+      "steps_min": 30000,
+      "steps_max": 56000,
+      "best_step_mean": 91333.33333333333,
+      "n_steps": 100000,
+      "test_mean": 0.045214218397935234,
+      "test_min": 0.04225410148501396,
+      "test_max": 0.04737233370542526
+    },
+    {
+      "arch": "deeponet",
+      "regime": "hybrid",
+      "n": 2048,
+      "runs": [
+        "tune_lambda_n2048_l0.01",
+        "seed_tune_lambda_n2048_l0.01_s1",
+        "seed_tune_lambda_n2048_l0.01_s2"
+      ],
+      "steps_mean": 77333.33333333333,
+      "steps_min": 76000,
+      "steps_max": 80000,
+      "best_step_mean": 93333.33333333333,
+      "n_steps": 100000,
+      "test_mean": 0.023182624951004982,
+      "test_min": 0.02295437455177307,
+      "test_max": 0.023369789123535156
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 16,
+      "runs": [
+        "ablation_kappa_physics_n16"
+      ],
+      "steps_mean": 14000.0,
+      "steps_min": 14000,
+      "steps_max": 14000,
+      "best_step_mean": 22000.0,
+      "n_steps": 100000,
+      "test_mean": 0.14647020399570465,
+      "test_min": 0.14647020399570465,
+      "test_max": 0.14647020399570465
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 32,
+      "runs": [
+        "ablation_kappa_physics_n32"
+      ],
+      "steps_mean": 12000.0,
+      "steps_min": 12000,
+      "steps_max": 12000,
+      "best_step_mean": 14000.0,
+      "n_steps": 100000,
+      "test_mean": 0.1300823986530304,
+      "test_min": 0.1300823986530304,
+      "test_max": 0.1300823986530304
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 64,
+      "runs": [
+        "ablation_kappa_physics_n64",
+        "seed_ablation_kappa_physics_n64_s1",
+        "seed_ablation_kappa_physics_n64_s2"
+      ],
+      "steps_mean": 16000.0,
+      "steps_min": 12000,
+      "steps_max": 20000,
+      "best_step_mean": 31333.333333333332,
+      "n_steps": 100000,
+      "test_mean": 0.1138473575313886,
+      "test_min": 0.1079445332288742,
+      "test_max": 0.1171777993440628
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 128,
+      "runs": [
+        "ablation_kappa_physics_n128"
+      ],
+      "steps_mean": 28000.0,
+      "steps_min": 28000,
+      "steps_max": 28000,
+      "best_step_mean": 28000.0,
+      "n_steps": 100000,
+      "test_mean": 0.10712677240371704,
+      "test_min": 0.10712677240371704,
+      "test_max": 0.10712677240371704
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 512,
+      "runs": [
+        "ablation_kappa_physics_n512"
+      ],
+      "steps_mean": 48000.0,
+      "steps_min": 48000,
+      "steps_max": 48000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000,
+      "test_mean": 0.09685631096363068,
+      "test_min": 0.09685631096363068,
+      "test_max": 0.09685631096363068
+    },
+    {
+      "arch": "deeponet",
+      "regime": "physics",
+      "n": 2048,
+      "runs": [
+        "ablation_kappa_physics_n2048",
+        "seed_ablation_kappa_physics_n2048_s1",
+        "seed_ablation_kappa_physics_n2048_s2"
+      ],
+      "steps_mean": 83333.33333333333,
+      "steps_min": 80000,
+      "steps_max": 86000,
+      "best_step_mean": 93333.33333333333,
+      "n_steps": 100000,
+      "test_mean": 0.10431128988663356,
+      "test_min": 0.10113196820020676,
+      "test_max": 0.10637836158275604
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 16,
+      "runs": [
+        "pino_data_n16",
+        "pino_data_n16_s1",
+        "pino_data_n16_s2"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 2000.0,
+      "n_steps": 100000,
+      "test_mean": 0.10031937559445699,
+      "test_min": 0.09574343264102936,
+      "test_max": 0.10687759518623352
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 32,
+      "runs": [
+        "pino_data_n32",
+        "pino_data_n32_s1",
+        "pino_data_n32_s2"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 4000.0,
+      "n_steps": 100000,
+      "test_mean": 0.06688732902208964,
+      "test_min": 0.06464476883411407,
+      "test_max": 0.06845574080944061
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 64,
+      "runs": [
+        "pino_data_n64",
+        "pino_data_n64_s1",
+        "pino_data_n64_s2"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 3333.3333333333335,
+      "n_steps": 100000,
+      "test_mean": 0.03927038609981537,
+      "test_min": 0.03598688542842865,
+      "test_max": 0.04156450927257538
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 128,
+      "runs": [
+        "pino_data_n128",
+        "pino_data_n128_s1",
+        "pino_data_n128_s2"
+      ],
+      "steps_mean": 4000.0,
+      "steps_min": 2000,
+      "steps_max": 6000,
+      "best_step_mean": 5333.333333333333,
+      "n_steps": 100000,
+      "test_mean": 0.024898881713549297,
+      "test_min": 0.023472696542739868,
+      "test_max": 0.025981619954109192
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 512,
+      "runs": [
+        "pino_data_n512",
+        "pino_data_n512_s1",
+        "pino_data_n512_s2"
+      ],
+      "steps_mean": 49333.333333333336,
+      "steps_min": 46000,
+      "steps_max": 52000,
+      "best_step_mean": 96666.66666666667,
+      "n_steps": 100000,
+      "test_mean": 0.008275515089432398,
+      "test_min": 0.00789325125515461,
+      "test_max": 0.009014908224344254
+    },
+    {
+      "arch": "fno",
+      "regime": "data",
+      "n": 2048,
+      "runs": [
+        "pino_data_n2048_w16",
+        "pino_data_n2048_w16_s1",
+        "pino_data_n2048_w16_s2"
+      ],
+      "steps_mean": 78000.0,
+      "steps_min": 76000,
+      "steps_max": 82000,
+      "best_step_mean": 94000.0,
+      "n_steps": 100000,
+      "test_mean": 0.0030691694313039384,
+      "test_min": 0.002991415560245514,
+      "test_max": 0.0031670110765844584
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 16,
+      "runs": [
+        "pino_hybrid_n16_all_l1",
+        "pino_hybrid_n16_all_l1_s1",
+        "pino_hybrid_n16_all_l1_s2"
+      ],
+      "steps_mean": 84000.0,
+      "steps_min": 80000,
+      "steps_max": 86000,
+      "best_step_mean": 97333.33333333333,
+      "n_steps": 100000,
+      "test_mean": 0.0027367431515206895,
+      "test_min": 0.002503705443814397,
+      "test_max": 0.0029138801619410515
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 32,
+      "runs": [
+        "pino_hybrid_n32_all_l1",
+        "pino_hybrid_n32_all_l1_s1",
+        "pino_hybrid_n32_all_l1_s2"
+      ],
+      "steps_mean": 84000.0,
+      "steps_min": 78000,
+      "steps_max": 90000,
+      "best_step_mean": 96000.0,
+      "n_steps": 100000,
+      "test_mean": 0.0029921801760792732,
+      "test_min": 0.0028703087009489536,
+      "test_max": 0.0031550959683954716
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 64,
+      "runs": [
+        "pino_hybrid_n64_all_l1",
+        "pino_hybrid_n64_all_l1_s1",
+        "pino_hybrid_n64_all_l1_s2"
+      ],
+      "steps_mean": 84000.0,
+      "steps_min": 78000,
+      "steps_max": 88000,
+      "best_step_mean": 95333.33333333333,
+      "n_steps": 100000,
+      "test_mean": 0.0028706210820625224,
+      "test_min": 0.002667144173756242,
+      "test_max": 0.0030127856880426407
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 128,
+      "runs": [
+        "pino_hybrid_n128_all_l1"
+      ],
+      "steps_mean": 86000.0,
+      "steps_min": 86000,
+      "steps_max": 86000,
+      "best_step_mean": 98000.0,
+      "n_steps": 100000,
+      "test_mean": 0.0028424363117665052,
+      "test_min": 0.0028424363117665052,
+      "test_max": 0.0028424363117665052
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 512,
+      "runs": [
+        "pino_hybrid_n512_all_l1"
+      ],
+      "steps_mean": 78000.0,
+      "steps_min": 78000,
+      "steps_max": 78000,
+      "best_step_mean": 90000.0,
+      "n_steps": 100000,
+      "test_mean": 0.002712977584451437,
+      "test_min": 0.002712977584451437,
+      "test_max": 0.002712977584451437
+    },
+    {
+      "arch": "fno",
+      "regime": "hybrid",
+      "n": 2048,
+      "runs": [
+        "pino_hybrid_n2048_all_l1",
+        "pino_hybrid_n2048_all_l1_s1",
+        "pino_hybrid_n2048_all_l1_s2"
+      ],
+      "steps_mean": 87333.33333333333,
+      "steps_min": 82000,
+      "steps_max": 92000,
+      "best_step_mean": 96666.66666666667,
+      "n_steps": 100000,
+      "test_mean": 0.002234597224742174,
+      "test_min": 0.0021843635477125645,
+      "test_max": 0.0022719120606780052
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 16,
+      "runs": [
+        "pino_physics_n16"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 2000.0,
+      "n_steps": 100000,
+      "test_mean": 0.06944845616817474,
+      "test_min": 0.06944845616817474,
+      "test_max": 0.06944845616817474
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 32,
+      "runs": [
+        "pino_physics_n32"
+      ],
+      "steps_mean": 2000.0,
+      "steps_min": 2000,
+      "steps_max": 2000,
+      "best_step_mean": 4000.0,
+      "n_steps": 100000,
+      "test_mean": 0.040700096637010574,
+      "test_min": 0.040700096637010574,
+      "test_max": 0.040700096637010574
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 64,
+      "runs": [
+        "pino_physics_n64"
+      ],
+      "steps_mean": 8000.0,
+      "steps_min": 8000,
+      "steps_max": 8000,
+      "best_step_mean": 86000.0,
+      "n_steps": 100000,
+      "test_mean": 0.022707760334014893,
+      "test_min": 0.022707760334014893,
+      "test_max": 0.022707760334014893
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 128,
+      "runs": [
+        "pino_physics_n128",
+        "pino_physics_n128_s1",
+        "pino_physics_n128_s2"
+      ],
+      "steps_mean": 15333.333333333334,
+      "steps_min": 8000,
+      "steps_max": 22000,
+      "best_step_mean": 72000.0,
+      "n_steps": 100000,
+      "test_mean": 0.012677341078718504,
+      "test_min": 0.012383519671857357,
+      "test_max": 0.012933432124555111
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 512,
+      "runs": [
+        "pino_physics_n512",
+        "pino_physics_n512_s1",
+        "pino_physics_n512_s2"
+      ],
+      "steps_mean": 74000.0,
+      "steps_min": 72000,
+      "steps_max": 78000,
+      "best_step_mean": 92666.66666666667,
+      "n_steps": 100000,
+      "test_mean": 0.003663130492592851,
+      "test_min": 0.0034605960827320814,
+      "test_max": 0.0038298345170915127
+    },
+    {
+      "arch": "fno",
+      "regime": "physics",
+      "n": 2048,
+      "runs": [
+        "pino_physics_n2048",
+        "pino_physics_n2048_s1",
+        "pino_physics_n2048_s2"
+      ],
+      "steps_mean": 85333.33333333333,
+      "steps_min": 78000,
+      "steps_max": 92000,
+      "best_step_mean": 94000.0,
+      "n_steps": 100000,
+      "test_mean": 0.0025398241511235633,
+      "test_min": 0.002378708217293024,
+      "test_max": 0.0026574560906738043
+    }
+  ]
+}

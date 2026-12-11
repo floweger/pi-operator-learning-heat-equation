@@ -1,0 +1,31 @@
+run_name: pino_physics_n16
+seed: 0
+
+# Kappa sensitivity of the PINO: physics only on the first 16 kappa fields
+# instead of 2048 (counterpart of the DeepONet ablation_kappa_physics_n16).
+# In the physics regime n_train is the number of kappa fields. No FEM solution
+# is used, not even for the normalization (normalization: reference).
+architecture: fno
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+
+n_train: 16
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval). The best checkpoint is reported either way.
+patience: 30000

@@ -1,0 +1,11 @@
+{
+  "regime": "physics",
+  "test_error": 0.09941401332616806,
+  "val_error": 0.10510124266147614,
+  "train_error": 0.10182937979698181,
+  "training_time": 3124.021548299934,
+  "eval_time": 0.3875658000470139,
+  "parameter_count": 34851,
+  "device": "cuda",
+  "git_hash": "f94660b908570f116f3fbeea1fe63e1d485b2f4b"
+}

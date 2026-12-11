@@ -1,0 +1,34 @@
+run_name: dgrid_physics_n2048_trunkkappa
+seed: 0
+
+# DeepONet whose trunk also receives the normalized kappa at the query point,
+# physics only on 2048 kappa fields with the grid residual. Identical to
+# dgrid_physics_n2048 except for `trunk_kappa: true` (50 more parameters).
+# The output stays linear in the trunk functions, but the basis functions now
+# depend on kappa locally. Tests whether the physics-informed DeepONet fails
+# because its output at x has no direct access to kappa(x): the residual needs
+# grad u ~ flux / kappa, which inherits the fine structure of kappa.
+residual: grid
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+  trunk_kappa: true
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

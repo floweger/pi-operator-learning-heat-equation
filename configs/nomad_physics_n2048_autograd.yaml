@@ -1,0 +1,30 @@
+run_name: nomad_physics_n2048_autograd
+seed: 0
+
+# Optional cross-check for nomad_physics_n2048: the same NOMAD with the
+# autograd residual at 256 random points per field instead of the grid
+# residual. Identical to ablation_kappa_physics_n2048 (DeepONet) except for
+# the architecture. Only needed if the grid result is surprising.
+architecture: nomad
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+n_collocation: 256
+
+n_train: 2048
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  decoder_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000

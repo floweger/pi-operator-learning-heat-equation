@@ -1,0 +1,29 @@
+run_name: seed_budget_data_n128_s2
+seed: 2
+
+# Seed repeat (notes/findings.md, section 8, "Seeds at the best settings"):
+# same as budget_data_n128 except the seed. Tests whether the 5-7 % gain of the best
+# hybrid setting over the best pure regime is larger than the seed spread.
+
+# Data-driven reference at a middle FEM budget, needed to judge the
+# hybrid lambda search (notes/findings.md, section 8). Same setup as
+# ablation_sensors_stride8, only n_train differs. First point of the budget
+# axis rerun with stride 8.
+regime: data
+
+n_train: 128
+n_points: 256
+batch_size: 32
+sensor_stride: 8
+
+model:
+  p: 100
+  branch_hidden: 50
+  trunk_hidden: 50
+  n_layers: 5
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+eval_every: 2000
