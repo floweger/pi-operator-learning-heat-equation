@@ -1,0 +1,31 @@
+run_name: pino_data_n128_e200_s1
+seed: 1
+
+# Follow-up after the seminar project: data-only reference for the
+# pino_hybrid_n128_matched_l1_e200 runs, with the same fine validation
+# (every 200 steps), so that s* and the cost are compared at equal resolution.
+# Settings as in pino_data_n128 except eval_every.
+architecture: fno
+regime: data
+
+n_train: 128
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+# Validation every 200 steps (instead of 2000) so that the number of steps s*
+# until a run is within 5 % of its best validation error is resolved finely
+# at small budgets, where runs converge within a few thousand steps.
+eval_every: 200
+# Stop when the validation error has not improved for 30k steps (longer than
+# one learning-rate interval), as in the main study.
+patience: 30000
