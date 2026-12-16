@@ -1,0 +1,34 @@
+run_name: pino_physics_n16_e200_s2
+seed: 2
+
+# Follow-up after the seminar project: physics-only reference for the
+# pino_hybrid_n16_matched_l1_e200 runs (physics term on the same 16 fields,
+# no FEM data), with the same fine validation, so that s* and the cost are
+# compared at equal resolution. Settings as in pino_physics_n16 except
+# eval_every and patience.
+architecture: fno
+regime: physics
+normalization: reference
+lambda_pde: 1.0
+lambda_bc: 1.0
+
+n_train: 16
+batch_size: 32
+
+model:
+  modes1: 12
+  modes2: 12
+  width: 16
+  pad: 8
+  n_layers: 4
+
+lr: 1.0e-3
+lr_decay_every: 25000
+lr_decay: 0.6
+n_steps: 100000
+# Validation every 200 steps (instead of 2000) so that s* is resolved finely.
+eval_every: 200
+# Stop when the validation error has not improved for 10k steps. Replaying the
+# existing physics-only PINO runs with 16 and 32 fields shows that a 10k
+# patience would not have changed their best validation error.
+patience: 10000
