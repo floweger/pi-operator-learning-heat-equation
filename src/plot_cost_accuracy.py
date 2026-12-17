@@ -57,9 +57,19 @@ Also printed and stored: how much the best validation error still improved in
 the last quarter of each final run (75k-100k steps), as a measure of how far
 the runs are from convergence.
 
+Follow-up after the seminar project (--followup): the same front with the
+FNO data-only and physics-only points for n <= 128 taken from the re-runs with
+validation every 200 steps (runs *_e200), plus the PINO hybrid with the physics
+term only on the labeled fields (pino_hybrid_n*_matched_l1_e200). Writes
+cost_accuracy_followup(.pdf/.png/.json) and cost_accuracy_flops_followup only;
+the step times stay those of the main study, because the *_e200 runs are never
+used for them (their intervals are 200 instead of 2000 steps). The DeepONet
+points keep the coarse validation of the main study.
+
 Usage:
     python src/plot_cost_accuracy.py [--out results/figures]
                                      [--cost-model results/benchmark/cost_model.json]
+                                     [--followup]
 """
 
 import argparse
@@ -106,12 +116,22 @@ FNO_PHYSICS = {n: f"pino_physics_n{n}" for n in BUDGETS}
 DGRID_HYBRID = {n: f"dgrid_hybrid_n{n}" for n in BUDGETS}
 DGRID_PHYSICS = {n: f"dgrid_physics_n{n}" for n in BUDGETS}
 # Diagnostic runs with other settings (other step cost), left out of the step times.
-EXCLUDED_RUNS = {"dgrid_physics_n2048_stride1"}
+EXCLUDED_RUNS = {"dgrid_physics_n2048_stride1",
+                 # DeepONet variants after the main study (Section 4.6):
+                 # other model sizes or trunk inputs, so other step costs.
+                 "dgrid_physics_n2048_p200", "dgrid_physics_n2048_trunkkappa",
+                 "dgrid_physics_n2048_w175", "dgrid_physics_n2048_trunkkappa_w175"}
+# Follow-up runs with validation every 200 steps: never used for the step
+# times or the any-time curves of the main study, only with --followup.
+FOLLOWUP_TAG = "_e200"
+FOLLOWUP_BUDGETS = [16, 32, 64, 128]
+FOLLOWUP_MATCHED = {n: f"pino_hybrid_n{n}_matched_l1_e200" for n in BUDGETS if n <= 512}
 
-COLORS = figstyle.REGIME_COLORS
+COLORS = dict(figstyle.REGIME_COLORS, hybrid_matched=figstyle.VARIANT_COLORS["matched"])
 LABELS = {"data": "data only", "physics": "physics only ($n$ fields, no FEM data)",
-          "hybrid": "hybrid"}
-MARKERS = figstyle.REGIME_MARKERS
+          "hybrid": "hybrid",
+          "hybrid_matched": "hybrid, $n_\\kappa = n$"}
+MARKERS = dict(figstyle.REGIME_MARKERS, hybrid_matched="s")
 ARCH_LABELS = figstyle.ARCH_LABELS
 LINESTYLES = figstyle.ARCH_LINESTYLES
 FRONT = figstyle.FRONT
@@ -213,14 +233,25 @@ def converged_step(run_dir):
     return int(steps[np.nonzero(val <= (1 + TOL) * val.min())[0][0]])
 
 
-def final_points(cost_model):
-    """Mean test error over seeds for every final setting."""
+def final_points(cost_model, followup=False):
+    """Mean test error over seeds for every final setting.
+
+    followup: FNO data only and physics only for n <= 128 from the *_e200
+    re-runs, plus the PINO hybrid with the physics term on the labeled fields.
+    """
+    fno_data, fno_physics = dict(FNO_DATA), dict(FNO_PHYSICS)
+    if followup:
+        for n in FOLLOWUP_BUDGETS:
+            fno_data[n] = f"pino_data_n{n}{FOLLOWUP_TAG}"
+            fno_physics[n] = f"pino_physics_n{n}{FOLLOWUP_TAG}"
     groups = [("deeponet", "data", n, data_only_name(n)) for n in BUDGETS]
     groups += [("deeponet", "hybrid", n, HYBRID[n]) for n in BUDGETS]
     groups += [("deeponet", "physics", n, base) for n, base in PHYSICS.items()]
-    groups += [("fno", "data", n, FNO_DATA[n]) for n in BUDGETS]
+    groups += [("fno", "data", n, fno_data[n]) for n in BUDGETS]
     groups += [("fno", "hybrid", n, base) for n, base in FNO_HYBRID.items()]
-    groups += [("fno", "physics", n, base) for n, base in FNO_PHYSICS.items()]
+    groups += [("fno", "physics", n, base) for n, base in fno_physics.items()]
+    if followup:
+        groups += [("fno", "hybrid_matched", n, base) for n, base in FOLLOWUP_MATCHED.items()]
     groups += [("deeponet_grid", "hybrid", n, base) for n, base in DGRID_HYBRID.items()]
     groups += [("deeponet_grid", "physics", n, base) for n, base in DGRID_PHYSICS.items()]
     points = []
@@ -267,6 +298,7 @@ def valid_runs():
     for pattern in patterns:
         for run_dir in sorted(RESULTS.glob(pattern)):
             if (run_dir.name in seen or run_dir.name in EXCLUDED_RUNS
+                    or FOLLOWUP_TAG in run_dir.name
                     or not (run_dir / "history.json").exists()
                     or not (run_dir / "config.yaml").exists()):
                 continue
@@ -313,7 +345,7 @@ def style(ax, unit):
     ax.grid(True, which="major")
 
 
-def main(out_dir, cost_model_path):
+def main(out_dir, cost_model_path, followup=False):
     if not cost_model_path.exists():
         raise SystemExit(f"{cost_model_path} missing: run src/benchmark_cost.py first")
     cost_model = json.loads(cost_model_path.read_text())
@@ -334,11 +366,13 @@ def main(out_dir, cost_model_path):
         print(f"  {kind:<17} {1e3 * v['value']:6.1f} ms  ({1e3 * v['min']:.1f}, "
               f"{1e3 * v['median']:.1f}; {v['n_runs']}, {v['n_intervals']})  {gflop:6.2f}")
     print()
-    points = final_points(cost_model)
+    points = final_points(cost_model, followup)
+    regimes = REGIMES + (("hybrid_matched",) if followup else ())
+    suffix = "_followup" if followup else ""
 
     figstyle.apply()
     regime_h = {r: Line2D([], [], color=COLORS[r], marker=MARKERS[r], lw=1.2,
-                          label=LABELS[r]) for r in REGIMES}
+                          label=LABELS[r]) for r in regimes}
     arch_h = {a: Line2D([], [], color=MUTED, marker="o", ls=LINESTYLES[a], lw=1.2,
                         mfc="white" if a == "fno" else MUTED, label=ARCH_LABELS[a])
               for a in ARCHS}
@@ -346,16 +380,19 @@ def main(out_dir, cost_model_path):
     # Filled column by column: first row regimes, second row architectures.
     handles = [regime_h["data"], arch_h["deeponet"], regime_h["hybrid"],
                arch_h["deeponet_grid"], regime_h["physics"], arch_h["fno"], front_h]
+    if followup:
+        handles.append(regime_h["hybrid_matched"])
 
     # Final settings: one figure per unit (seconds for the main text, FLOPs
     # for the appendix), large enough to label every point.
-    for unit, name in (("seconds", "cost_accuracy"), ("flops", "cost_accuracy_flops")):
+    for unit, name in (("seconds", "cost_accuracy" + suffix),
+                       ("flops", "cost_accuracy_flops" + suffix)):
         fig, ax = plt.subplots(figsize=(figstyle.FULL, 3.9))
         front_c, front_e = lower_envelope([p[unit] for p in points],
                                           [p["test_mean"] for p in points])
         ax.step(front_c, front_e, where="post", color=FRONT, lw=2.2, zorder=1, alpha=0.6)
         for arch in ARCHS:
-            for regime in REGIMES:
+            for regime in regimes:
                 sel = sorted((p for p in points
                               if p["arch"] == arch and p["regime"] == regime),
                              key=lambda p: p["n_train"])
@@ -379,11 +416,19 @@ def main(out_dir, cost_model_path):
         items = [(p[unit], p["test_mean"], str(p["n_train"]),
                   MUTED if p["regime"] == "data" else COLORS[p["regime"]],
                   (p["arch"], p["regime"]))
-                 for regime in ("data", "physics", "hybrid")
+                 for regime in ("data", "physics", "hybrid", "hybrid_matched")
                  for p in sorted(points, key=lambda q: (q["arch"], q["n_train"]))
                  if p["regime"] == regime]
         figstyle.place_labels(fig, ax, items)
         figstyle.save(fig, out_dir, name)
+
+    if followup:
+        (out_dir / "cost_accuracy_followup.json").write_text(json.dumps({
+            "cost_model": cost_model, "step_seconds_real_runs": step_seconds,
+            "final_points": points, "plotting_commit": git_hash()}, indent=2))
+        print(f"Wrote {out_dir / 'cost_accuracy_followup.pdf'}, "
+              "cost_accuracy_flops_followup.pdf, .png and .json")
+        return
 
     # Any time during training: best validation error reachable for a given cost.
     fig, axes = plt.subplots(1, 2, figsize=(figstyle.FULL, 2.9))
@@ -491,5 +536,7 @@ if __name__ == "__main__":
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--out", type=Path, default=RESULTS / "figures")
     parser.add_argument("--cost-model", type=Path, default=COST_MODEL)
+    parser.add_argument("--followup", action="store_true",
+                        help="front with the follow-up runs (*_e200), see docstring")
     args = parser.parse_args()
-    main(args.out, args.cost_model)
+    main(args.out, args.cost_model, args.followup)
