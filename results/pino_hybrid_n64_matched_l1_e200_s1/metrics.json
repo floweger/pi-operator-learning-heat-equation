@@ -1,0 +1,21 @@
+{
+  "regime": "hybrid",
+  "architecture": "fno",
+  "normalization": "data",
+  "stats": {
+    "kappa_mean": 0.005957556888461113,
+    "kappa_std": 0.5304160118103027,
+    "u_mean": 0.03411689028143883,
+    "u_std": 0.024207428097724915
+  },
+  "test_error": 0.022196732461452484,
+  "val_error": 0.022448770701885223,
+  "best_step": 12000,
+  "stopped_at": 22000,
+  "train_error": 0.0036804769188165665,
+  "training_time": 1721.0447172999557,
+  "eval_time": 6.575082100040163,
+  "parameter_count": 298369,
+  "device": "cuda",
+  "git_hash": "9082c81aca5beb9d61e6cd7f03f6a9657cd11fe7"
+}

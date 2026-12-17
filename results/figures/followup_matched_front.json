@@ -1,0 +1,250 @@
+{
+ "c_step": {
+  "data": 0.040639941850007744,
+  "hybrid": 0.08547274202999253,
+  "physics": 0.04491960535000544
+ },
+ "new_points": [
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 16,
+   "test_mean": 0.10009222229321797,
+   "seconds": 11.159950626990758,
+   "seeds": 3,
+   "s_star": [
+    400,
+    200,
+    200
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "physics",
+   "n": 16,
+   "test_mean": 0.07016349832216899,
+   "seconds": 44.91960535000544,
+   "seeds": 3,
+   "s_star": [
+    1000,
+    1000,
+    1000
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "hybrid-matched",
+   "n": 16,
+   "test_mean": 0.0748002901673317,
+   "seconds": 45.908095216318046,
+   "seeds": 3,
+   "s_star": [
+    400,
+    600,
+    600
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 32,
+   "test_mean": 0.06679392357667287,
+   "seconds": 22.319901253981516,
+   "seeds": 3,
+   "s_star": [
+    400,
+    600,
+    600
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "physics",
+   "n": 32,
+   "test_mean": 0.03973114614685377,
+   "seconds": 59.89280713334059,
+   "seeds": 3,
+   "s_star": [
+    1200,
+    1400,
+    1400
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "hybrid-matched",
+   "n": 32,
+   "test_mean": 0.04200946042935053,
+   "seconds": 80.41982482863708,
+   "seeds": 3,
+   "s_star": [
+    800,
+    1200,
+    800
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 64,
+   "test_mean": 0.03926608090599378,
+   "seconds": 39.221143594628664,
+   "seeds": 3,
+   "s_star": [
+    800,
+    1000,
+    1000
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "physics",
+   "n": 64,
+   "test_mean": 0.02187195234000683,
+   "seconds": 230.58730746336127,
+   "seeds": 3,
+   "s_star": [
+    6200,
+    5000,
+    4200
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "hybrid-matched",
+   "n": 64,
+   "test_mean": 0.02273610606789589,
+   "seconds": 257.70875729126567,
+   "seeds": 3,
+   "s_star": [
+    2200,
+    3800,
+    3000
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 128,
+   "test_mean": 0.02490487756828467,
+   "seconds": 75.73295773259015,
+   "seeds": 3,
+   "s_star": [
+    1600,
+    1600,
+    2200
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "physics",
+   "n": 128,
+   "test_mean": 0.012604494579136372,
+   "seconds": 598.9280713334059,
+   "seeds": 3,
+   "s_star": [
+    15000,
+    17600,
+    7400
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "hybrid-matched",
+   "n": 128,
+   "test_mean": 0.013255268956224123,
+   "seconds": 714.8539126525139,
+   "seeds": 3,
+   "s_star": [
+    8400,
+    8400,
+    8200
+   ]
+  },
+  {
+   "arch": "fno",
+   "regime": "hybrid-matched",
+   "n": 512,
+   "test_mean": 0.00379831250756979,
+   "seconds": 6078.888933739774,
+   "seeds": 3,
+   "s_star": [
+    75400,
+    65600,
+    72000
+   ]
+  }
+ ],
+ "front": [
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 16,
+   "test": 0.10009222229321797,
+   "seconds": 11.159950626990758
+  },
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 32,
+   "test": 0.06679392357667287,
+   "seconds": 22.319901253981516
+  },
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 64,
+   "test": 0.03926608090599378,
+   "seconds": 39.221143594628664
+  },
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 128,
+   "test": 0.02490487756828467,
+   "seconds": 75.73295773259015
+  },
+  {
+   "arch": "fno",
+   "regime": "physics",
+   "n": 64,
+   "test": 0.02187195234000683,
+   "seconds": 230.58730746336127
+  },
+  {
+   "arch": "fno",
+   "regime": "physics",
+   "n": 128,
+   "test": 0.012604494579136372,
+   "seconds": 598.9280713334059
+  },
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 512,
+   "test": 0.008275515089432398,
+   "seconds": 2015.2280475440202
+  },
+  {
+   "arch": "fno",
+   "regime": "data",
+   "n": 2048,
+   "test": 0.0030691694313039384,
+   "seconds": 3211.2124627418234
+  },
+  {
+   "arch": "fno",
+   "regime": "physics",
+   "n": 2048,
+   "test": 0.0025398241511235633,
+   "seconds": 3833.1396565337977
+  },
+  {
+   "arch": "fno",
+   "regime": "hybrid",
+   "n": 2048,
+   "test": 0.002234597224742174,
+   "seconds": 7505.916469060568
+  }
+ ]
+}
