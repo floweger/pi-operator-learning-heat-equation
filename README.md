@@ -25,6 +25,19 @@ bilinear FEM solver (scikit-fem) on a 65 x 65 grid.
 
 ## Main results
 
+![Test error over total cost](results/figures/cost_accuracy.png)
+
+*Test error over the total cost in seconds (FEM solutions plus training until
+the run is within 5 % of its best validation error), for every architecture,
+regime and budget; labels give the number of fields n, mean over three seeds.
+The gray line is the Pareto front: no other setting is both cheaper and more
+accurate. Up to about 300 s the front consists of data-only models; above
+that, physics-only PINO and data-only FNO alternate, and the hybrid PINO with
+2048 labeled fields is the most accurate setting. No physics-informed DeepONet
+lies on the front. A follow-up with finer validation and a hybrid PINO with the
+physics term only on the labeled fields is shown in
+[`cost_accuracy_followup.png`](results/figures/cost_accuracy_followup.png).*
+
 - **PINO uses the physics loss well.** Without a single FEM solution, a
   physics-only PINO is more accurate than a data-only FNO at every budget; a
   coefficient field without its solution is worth about two labeled fields.
